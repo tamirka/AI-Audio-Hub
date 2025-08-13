@@ -1,0 +1,7 @@
+{
+  "name": "AI Audio Transcriber",
+  "description": "A simple web application to record audio from your microphone and transcribe it to text using the power of Gemini AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
